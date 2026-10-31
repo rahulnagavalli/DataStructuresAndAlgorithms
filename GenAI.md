@@ -25,8 +25,10 @@ Gen AI:
 Terminology: 
 
 Agent: 
-  - An Agent is a system that leverages an AI model to interact with its environment in order to achieve a user defined task.
-  - Agent's work is a continous cycle of Think, Action and Observation.
+  - It is a program that runs an LLM in a loop.
+  - On each step, LLM decides what the next step should be, and the program carries out that step.
+  - What is the difference between this and a regular program?: In a normal program, a developer hard-codes the sequence of steps. In an
+    agent, the LLM decides the next steps.
 
 Tools: 
   - They are just functions that give AI models extra capabilities - like, web search or any complex math calculations.
@@ -321,8 +323,13 @@ An agent's memory is split into two types.
 - long term memory: across multiple sessions.
 
 
-  
+A LLM on its own cannot call an API, query a database or get updated information on anything.
+
+LangChain:
+- It is a framework for building applications powered by LLMs
 
 
-
+TODO: 
+1. create a basic chat bot that references your company's knowledge base and improve it step by step.
+2. improve it to be an autonomous agent.
 
