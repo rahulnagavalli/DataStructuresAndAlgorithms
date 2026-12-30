@@ -333,3 +333,6 @@ TODO:
 1. create a basic chat bot that references your company's knowledge base and improve it step by step.
 2. improve it to be an autonomous agent.
 
+
+pre-training, RL, post-training, Inference
+
